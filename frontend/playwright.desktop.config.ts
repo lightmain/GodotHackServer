@@ -12,4 +12,9 @@ export default defineConfig({
   expect: {
     timeout: 15_000,
   },
+  use: {
+    contextOptions: {
+      reducedMotion: "reduce",
+    },
+  },
 });

@@ -109,6 +109,10 @@ html[data-ui-motion-capable="true"] .game-stage[data-game-stage-initial="true"] 
     transition-duration: 0ms !important;
   }
 
+  .save-import-success {
+    animation: none !important;
+  }
+
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation: none !important;

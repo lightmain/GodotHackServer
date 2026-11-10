@@ -85,6 +85,9 @@ export default defineConfig({
   },
   use: {
     baseURL: `${previewOrigin}${deploymentBasePath}`,
+    contextOptions: {
+      reducedMotion: "reduce",
+    },
     headless: true,
     viewport: { width: 1280, height: 900 },
     screenshot: "only-on-failure",

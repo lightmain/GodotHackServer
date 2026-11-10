@@ -15,6 +15,9 @@ export default defineConfig({
   },
   use: {
     baseURL: `${origin}/`,
+    contextOptions: {
+      reducedMotion: "reduce",
+    },
     headless: true,
     viewport: { width: 1280, height: 900 },
     screenshot: "only-on-failure",
